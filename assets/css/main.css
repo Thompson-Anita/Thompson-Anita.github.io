@@ -2631,3 +2631,15 @@ input, select, textarea {
 				}
 
 	}
+/* Smaller project images */
+#portfolio .item a.image.fit {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto 1.5em auto;
+}
+
+#portfolio .item a.image.fit img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}	
